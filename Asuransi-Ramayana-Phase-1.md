@@ -1,5 +1,5 @@
 
-# Project Pertama
+# PIC
 Project Asuransi Ramayana Phase 1, saya bergabung dalam project ini sebagai Manual Tester mulai 10 November 2022 - 26 Februari 2024
 Diproject ini saya bertanggung jawab melakukan Testing Manual untuk:
 

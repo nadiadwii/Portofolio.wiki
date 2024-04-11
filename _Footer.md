@@ -5,8 +5,12 @@ Sebagai seorang Quality Assurance saya memiliki pengalaman dalam membuat Test Ca
 Berikut saya lampirkan portofolio yang dapat bapak/ibu lihat :
 
 
-> [Pengenalan dan Team (CLick here 🚀)](https://github.com/nadiadwii/Portofolio/wiki/Introduction)
+[Pengenalan dan Team (Click here 🚀)](https://github.com/nadiadwii/Portofolio/wiki/Introduction)
 
->  [Asuransi Ramayana Phase 1 (CLick here 🚀)](https://github.com/nadiadwii/Portofolio/wiki/Asuransi-Ramayana-Phase-1)
+[Asuransi Ramayana (Click here 🚀)](https://github.com/nadiadwii/Portofolio/wiki/Asuransi-Ramayana-Phase-1)
 
-> [Sauce Demo (CLick here 🚀)](https://github.com/nadiadwii/Portofolio/wiki/Sauce-Demo)
+[Moxa (Click here 🚀)](https://github.com/nadiadwii/Portofolio.wiki.git)
+
+> Dan berikut example Automation dan Manual Testing yang saya kerjakan mengunakan dummy web saucedemo.com
+
+[Sauce Demo (Click here 🚀)](https://github.com/nadiadwii/Portofolio/wiki/Sauce-Demo)

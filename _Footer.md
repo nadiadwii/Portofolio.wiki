@@ -8,4 +8,4 @@ Berikut saya lampirkan portofolio yang dapat bapak/ibu lihat :
 
 [Asuransi Ramayana Phase 1](https://github.com/nadiadwii/Portofolio/wiki/Asuransi-Ramayana-Phase-1)
 
-[Sauce Demo Automation](https://github.com/nadiadwii/Sauce_Demo_Katalon)
+[Sauce Demo Automation](https://github.com/nadiadwii/Portofolio/wiki/Sauce-Demo)

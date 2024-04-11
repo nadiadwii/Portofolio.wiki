@@ -17,4 +17,9 @@ Berikut saya lampirkan portofolio yang dapat bapak/ibu lihat :
 
 
 
-![Kartu Nama Kode QR Makanan Sederhana Terang Hitam Putih(1)](https://github.com/nadiadwii/Portofolio/assets/116480186/cbdcd40a-f3c8-458f-bdb2-5b9e4aea2060)
+Best Regards,
+
+Nadia
+![Doc2](https://github.com/nadiadwii/Portofolio/assets/116480186/698a23fe-f1ff-4d0a-a134-f48cd086c828)
+
+

@@ -14,3 +14,7 @@ Berikut saya lampirkan portofolio yang dapat bapak/ibu lihat :
 > Dan berikut example Automation dan Manual Testing yang saya kerjakan mengunakan dummy web saucedemo.com
 
 [Sauce Demo (Click here 🚀)](https://github.com/nadiadwii/Portofolio/wiki/Sauce-Demo)
+
+
+
+![Kartu Nama Kode QR Makanan Sederhana Terang Hitam Putih](https://github.com/nadiadwii/Portofolio/assets/116480186/d1ad6734-c349-48db-9abd-a4e0d330fc51)

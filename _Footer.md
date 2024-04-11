@@ -7,6 +7,6 @@ Berikut saya lampirkan portofolio yang dapat bapak/ibu lihat :
 
 > [Pengenalan dan Team (CLick here 🚀)](https://github.com/nadiadwii/Portofolio/wiki/Introduction)
 
-[Asuransi Ramayana Phase 1 (CLick here 🚀)](https://github.com/nadiadwii/Portofolio/wiki/Asuransi-Ramayana-Phase-1)
+>  [Asuransi Ramayana Phase 1 (CLick here 🚀)](https://github.com/nadiadwii/Portofolio/wiki/Asuransi-Ramayana-Phase-1)
 
-[Sauce Demo (CLick here 🚀)](https://github.com/nadiadwii/Portofolio/wiki/Sauce-Demo)
+> [Sauce Demo (CLick here 🚀)](https://github.com/nadiadwii/Portofolio/wiki/Sauce-Demo)

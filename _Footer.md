@@ -4,8 +4,9 @@ Sebagai seorang Quality Assurance saya memiliki pengalaman dalam membuat Test Ca
 
 Berikut saya lampirkan portofolio yang dapat bapak/ibu lihat :
 
-[Pengenalan dan Team](https://github.com/nadiadwii/Portofolio/wiki/Introduction)
 
-[Asuransi Ramayana Phase 1](https://github.com/nadiadwii/Portofolio/wiki/Asuransi-Ramayana-Phase-1)
+> [Pengenalan dan Team (CLick here 🚀)](https://github.com/nadiadwii/Portofolio/wiki/Introduction)
 
-[Sauce Demo Automation](https://github.com/nadiadwii/Portofolio/wiki/Sauce-Demo)
+[Asuransi Ramayana Phase 1 (CLick here 🚀)](https://github.com/nadiadwii/Portofolio/wiki/Asuransi-Ramayana-Phase-1)
+
+[Sauce Demo (CLick here 🚀)](https://github.com/nadiadwii/Portofolio/wiki/Sauce-Demo)

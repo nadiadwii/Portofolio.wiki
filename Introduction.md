@@ -1,4 +1,4 @@
-Hai, namaku Nadia. Kenalin ini team QC pertamaku, E.T Team aka External Team Project. Iya External karena team ini nge-handle project diluar Astra Cread Companies (ACC). Diteam ini sendiri ada 2 project besar yaitu Asuransi Ramayana dan Moxa dengan 1 cell lead sebagai koordinator. Aku bergabung di sini dari November 2022 yang merupakan pengalaman pertamaku terjun kedunia profesional sebagai QA/QC
+Hai, namaku Nadia. Kenalin ini **team QA/QC pertamaku**, E.T Team aka External Team Project. Iya External karena team ini nge-handle project diluar Astra Cread Companies (ACC). Diteam ini sendiri ada 2 project besar yaitu Asuransi Ramayana dan Moxa dengan 1 cell lead sebagai koordinator. Aku bergabung di sini dari November 2022 yang merupakan **pengalaman pertamaku** terjun kedunia profesional sebagai QA/QC
 💯
 
 ![WhatsApp Image 2024-04-08 at 18 55 21_12ff4832](https://github.com/nadiadwii/Portofolio/assets/116480186/f6cbe994-8906-4e6a-8f36-93e9d443840c)

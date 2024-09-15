@@ -15,7 +15,7 @@ Berikut saya lampirkan portofolio yang dapat bapak/ibu lihat :
 
 [Sauce Demo (Click here 🚀)](https://github.com/nadiadwii/Portofolio/wiki/Sauce-Demo)
 
-> Lainnya
+> Dan berikut beberapa project lainnya yang saya buat selama kuliah
 
 [Project Kuliah (Click here 🚀)](https://github.com/nadiadwii/Portofolio.wiki.git)
 

@@ -8,4 +8,8 @@ Test scenario ini mencakup pengujian berbagai fitur pada aplikasi Sauce Demo, mu
 
 # Automation
 
-[Automation Katalon Sauce Demo](https://github.com/nadiadwii/Sauce_Demo_Katalon)
+[Automation Katalon Sauce Demo (Click here 🚀)](https://github.com/nadiadwii/Sauce_Demo_Katalon)
+
+Berikut script automation katalon yang saya buat untuk beberapa Test Case pada website Sauce Demo. Automation ini berjalan sesuai dengan Dokumen Test Scenario yang telah dibuat sebelumnya.
+
+![image](https://github.com/user-attachments/assets/158d8801-b69e-4ee6-9b5e-6549a31459cb)

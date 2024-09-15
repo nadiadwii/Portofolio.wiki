@@ -17,7 +17,7 @@ Berikut saya lampirkan portofolio yang dapat bapak/ibu lihat :
 
 > Lainnya
 
-[Project Kuliah (Click here 🚀)]
+[Project Kuliah (Click here 🚀)](https://github.com/nadiadwii/Portofolio.wiki.git)
 
 
 

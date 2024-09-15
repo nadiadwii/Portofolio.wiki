@@ -17,7 +17,7 @@ Berikut saya lampirkan portofolio yang dapat bapak/ibu lihat :
 
 > Dan berikut beberapa project lainnya yang saya buat selama kuliah
 
-[Project Kuliah (Click here 🚀)](https://github.com/nadiadwii/Portofolio.wiki.git)
+[Project Kuliah (Click here 🚀)](https://github.com/nadiadwii/Portofolio/wiki/Project-Kuliah)
 
 
 

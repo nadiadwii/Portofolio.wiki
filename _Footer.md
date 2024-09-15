@@ -7,13 +7,17 @@ Berikut saya lampirkan portofolio yang dapat bapak/ibu lihat :
 
 [Pengenalan dan Team (Click here 🚀)](https://github.com/nadiadwii/Portofolio/wiki/Introduction)
 
-[Asuransi Ramayana (Click here 🚀)](https://github.com/nadiadwii/Portofolio/wiki/Asuransi-Ramayana-Phase-1)
+[Proyek Asuransi Ramayana (Click here 🚀)](https://github.com/nadiadwii/Portofolio/wiki/Asuransi-Ramayana-Phase-1)
 
-[Moxa (Click here 🚀)](https://github.com/nadiadwii/Portofolio.wiki.git)
+[Proyek Moxa (Click here 🚀)](https://github.com/nadiadwii/Portofolio.wiki.git)
 
 > Dan berikut example Automation dan Manual Testing yang saya kerjakan mengunakan dummy web saucedemo.com
 
 [Sauce Demo (Click here 🚀)](https://github.com/nadiadwii/Portofolio/wiki/Sauce-Demo)
+
+> Lainnya
+
+[Project Kuliah (Click here 🚀)]
 
 
 

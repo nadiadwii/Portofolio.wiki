@@ -12,8 +12,15 @@ Diproject ini saya bertanggung jawab melakukan Testing Manual untuk:
 
 # Test Scenario
 
+Menyusun dokumen Test Scenario berdasarkan Functional Specification Document, dilengkapi dengan Test Case, User Story, langkah-langkah pengujian, Expected Result, dan elemen lainnya
 
-# Bug Report
+![image](https://github.com/user-attachments/assets/968806eb-8d34-43ba-831d-767eedcfdcff)
+
+![image](https://github.com/user-attachments/assets/a632bf4f-4977-447f-952a-a72c2d0f8478)
+
+
+
+# Bug Tracking
 
 
 # Manual Guide

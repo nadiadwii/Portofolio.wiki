@@ -25,5 +25,25 @@ Menyusun dokumen Test Scenario berdasarkan Functional Specification Document, di
 
 # Manual Guide
 
+![image](https://github.com/user-attachments/assets/31ad6039-842d-48e2-8d97-bb137cdebc32)
+
+![image](https://github.com/user-attachments/assets/5c61a987-b558-4ed9-ac0f-c8b2c27aebeb)
+
+Bengkel
+
+![image](https://github.com/user-attachments/assets/3e03ad65-03ea-4ff5-970e-622597c943d6)
+
+![image](https://github.com/user-attachments/assets/d0ad76fc-d660-487e-9c25-dc5756e5af74)
+
+CMS
+
+![image](https://github.com/user-attachments/assets/8baf8586-2c0f-4047-a155-ee46327877b3)
+
+![image](https://github.com/user-attachments/assets/8e5ca4e5-a3fe-4630-bfde-564486261cbb)
+
+
+
+
+
 
 # UAT

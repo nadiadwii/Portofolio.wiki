@@ -23,6 +23,9 @@ Menyusun dokumen Test Scenario berdasarkan Functional Specification Document, di
 # Bug Tracking
 
 
+
+![tfg](https://github.com/user-attachments/assets/be508ee2-7bde-4690-a3dc-720568869bd2)
+
 # Manual Guide
 
 ![image](https://github.com/user-attachments/assets/31ad6039-842d-48e2-8d97-bb137cdebc32)

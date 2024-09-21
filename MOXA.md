@@ -1,6 +1,6 @@
 # Task
 
-Melakukan pengujianManual untuk aplikasi mobile Moxa dan CMS, mencakup fitur existing maupun pengembangan fitur baru. Beberapa fitur yang pernah saya uji antara lain Moxamart, Top Up dan Tagihan, Pinjaman dengan Jaminan, serta Pinjaman Tanpa Jaminan, dan lainnya.
+Melakukan pengujian Manual untuk aplikasi mobile Moxa dan CMS, mencakup fitur existing maupun pengembangan fitur baru. Beberapa fitur yang pernah saya uji antara lain Moxamart, Top Up dan Tagihan, Pinjaman dengan Jaminan, serta Pinjaman Tanpa Jaminan, dan lainnya.
 
 ![image-20240921-083407](https://github.com/user-attachments/assets/3e38cf41-deb3-4ad4-8cf4-d34bed443368)
 

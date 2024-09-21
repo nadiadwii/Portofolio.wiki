@@ -14,7 +14,7 @@ Melakukan bug tracking untuk setiap bug yang ditemukan menggunakan Jira, menyert
 
 # Test Scenario
 
-Menyusun Test Case dan Test Scenario yang mendetail, termasuk Positive Case dan Negative Case, untuk mendukung proses pengujian dan memastikan cakupan pengujian yang menyeluruh
+Menyusun Test Case dan Test Scenario yang mendetail, termasuk Positive Case dan Negative Case, untuk mendukung proses pengujian dan memastikan cakupan pengujian yang menyeluruh.
 
 ![Test-Scenario_Kredit-Pintar-xlsx-Google-Spreadsheet](https://github.com/user-attachments/assets/a385a4ce-2f7b-4c68-b438-9f67abd85de0)
 
